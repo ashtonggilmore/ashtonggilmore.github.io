@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://ashtongilmore.com/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://ashtongilmore.com/</loc>
+</url>
+<url>
+<loc>https://ashtongilmore.com/custom-instruction-booklets-kit-cards/</loc>
+<lastmod>2026-11-29T17:19:38-07:00</lastmod>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/2/bell-towers-lined-up.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/2/gallery/miniBellTowerInstructions-page3-thumbnail.webp</image:loc>
+<image:title><![CDATA[mini bell towers sample]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/2/gallery/BookLayout_BellTowerV2Instructions-spread-8-thumbnail.webp</image:loc>
+<image:title><![CDATA[full size towers sample]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/2/gallery/bellTowerPackaging-outlines-thumbnail.webp</image:loc>
+<image:title><![CDATA[packaging front sample]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://ashtongilmore.com/dewalt-drill-storage-rack/</loc>
+<lastmod>2026-11-29T17:43:21-07:00</lastmod>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/3/PXL_20261007_183538906.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/3/PXL_20261007_183538906-2.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://ashtongilmore.com/magnetic-puzzle-box-cs-edition/</loc>
+<lastmod>2026-11-29T18:10:09-07:00</lastmod>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/4/Red-Puzzle-Box-Portfolio-Thumbnail.png</image:loc>
+<image:title><![CDATA[red and black box six inches square with text on top.]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/4/IMG_20250324_124911-2.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/4/Pasted-image-20260508145112.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/4/Pasted-image-20260508145310.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://ashtongilmore.com/prehistoric-skull-scan/</loc>
+<lastmod>2026-11-29T17:08:39-07:00</lastmod>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/1/dino-skull-bottom.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://ashtongilmore.com/media/posts/1/dino-skull-top.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+</urlset>

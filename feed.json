@@ -1,0 +1,80 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Ashton Gilmore",
+    "description": "",
+    "home_page_url": "https://ashtongilmore.com",
+    "feed_url": "https://ashtongilmore.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Ashton Gilmore"
+    },
+    "items": [
+        {
+            "id": "https://ashtongilmore.com/magnetic-puzzle-box-cs-edition/",
+            "url": "https://ashtongilmore.com/magnetic-puzzle-box-cs-edition/",
+            "title": "Magnetic Puzzle Box - CS Edition",
+            "summary": "I was asked to make up some kind of puzzle box for&hellip;",
+            "content_html": "<p><!-- obsidian --></p>\n<h1 data-heading=\"Overview\">Overview</h1>\n<p>I was asked to make up some kind of puzzle box for the SUU college of engineering and computational sciences scavenger hunt. They wanted it to involve the use of magnets in the solving. My idea was a simple 6 bit binary number 42. I used binary both for it's connection to computer science/engineering (making it a little more relevant/topical) but also because it meant my lock mechanism could use tumblers that sit in two positions (locked/unlocked).</p>\n<h1 data-heading=\"Basic Idea\">Basic Idea</h1>\n<ul>\n<li>The majority of the box will be 3d printed with a small amount of laser cut/engraved plates for any of the text. Although you can embed text with multicolor 3d printing, it's not very clear and I need the text to be very clear and legible. I also only have a single printer with multicolor capabilities and the time crunch would make it difficult to do so much wording on a single machine.</li>\n<li>I'll try to stick to a black, white, and red color scheme to match school colors and also make the box easy to see in the hallway.</li>\n</ul>\n<h1 data-heading=\"V1\">V1</h1>\n<p>Some pretty major problems in V1 my design. First, once unlocked the magnets can fall back into the center ridge, which makes it unable to close properly. This is fixed with some simple gating when it's in the 'unlocked' position.<br>Another problem is that it freely goes between unlocked and locked positions, which means the gates won't be very effective with any normal handling. I solved this with a spring loaded pin that snaps it into locked position. A small tab on the lower box presses the pin so it can be relocked.</p>\n<p>I also keyed the lid so it more obviously only fits on in a single orientation.</p>\n<h1 data-heading=\"Intermediate tests\">Intermediate tests</h1>\n<ul>\n<li>pin hole is too tight (using an M2, because I need the head in order to retain it.)</li>\n<li>dovetails could be a bit more loose for ease of assembly</li>\n<li>messed up an offset face that needed to be sanded down.</li>\n<li>add a hole to the magnet 'tool' and the base in order to tie them together/to the table. We don't want people losing/taking them and ruining the puzzle for others.</li>\n</ul>\n<h1 data-heading=\"V2\">V2</h1>\n<p>Only remaining problem is that the locking lugs are a little weak due to print orientation and insufficient material.<br>Also, during assembly superglue from the labels leaked into the 'tumbler' cavity and seized one of the magnets in place.</p>\n<pre><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/4/IMG_20250324_124911-2.jpg\" alt=\"\" width=\"4000\" height=\"3000\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/4/responsive/IMG_20250324_124911-2-xs.jpg 300w ,https://ashtongilmore.com/media/posts/4/responsive/IMG_20250324_124911-2-sm.jpg 480w ,https://ashtongilmore.com/media/posts/4/responsive/IMG_20250324_124911-2-md.jpg 768w ,https://ashtongilmore.com/media/posts/4/responsive/IMG_20250324_124911-2-lg.jpg 1024w\"></figure>photo of destroyed box (damage to second tumbler)</pre>\n<p>I simply reprinted the damaged parts and used it as the final version.<br>Deployed for the challenge, it worked just fine for the 6-8 teams that showed up to solve it and get the secret code out of the bottom.</p>\n<pre><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/4/Pasted-image-20260508145112.png\" alt=\"\" width=\"763\" height=\"838\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145112-xs.png 300w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145112-sm.png 480w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145112-md.png 768w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145112-lg.png 1024w\"></figure>TOP VIEW: <em>Magnets Shown in RED, currently in 'unlock' position</em></pre>\n<pre><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/4/Pasted-image-20260508145310.png\" alt=\"\" width=\"1846\" height=\"501\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145310-xs.png 300w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145310-sm.png 480w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145310-md.png 768w ,https://ashtongilmore.com/media/posts/4/responsive/Pasted-image-20260508145310-lg.png 1024w\"></figure><br><br>FRONT VIEW: Visible are the center locking fin and retaining dovetails to keep assembly together.</pre>",
+            "image": "https://ashtongilmore.com/media/posts/4/Red-Puzzle-Box-Portfolio-Thumbnail.png",
+            "author": {
+                "name": "Ashton Gilmore"
+            },
+            "tags": [
+                   "CAD",
+                   "3D Printing"
+            ],
+            "date_published": "2026-11-29T18:10:09-07:00",
+            "date_modified": "2026-11-29T18:10:09-07:00"
+        },
+        {
+            "id": "https://ashtongilmore.com/dewalt-drill-storage-rack/",
+            "url": "https://ashtongilmore.com/dewalt-drill-storage-rack/",
+            "title": "Dewalt Drill Storage Rack",
+            "summary": "This was a quick one day project for holding dewalt drills and&hellip;",
+            "content_html": "<p>This was a quick one day project for holding dewalt drills and impact drivers alongside their batteries and charger stations.<br>Drawn in Onshape and toolpathed on Vcarve Pro, it was machined from 3/4\" baltic birch plywood. I used a 3/8\" downcut for roughing and a 1/4\" upcut for finishing and dogbone corner relief.</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/3/PXL_20261007_183538906-2.jpg\" alt=\"\" width=\"6144\" height=\"8160\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/3/responsive/PXL_20261007_183538906-2-xs.jpg 300w ,https://ashtongilmore.com/media/posts/3/responsive/PXL_20261007_183538906-2-sm.jpg 480w ,https://ashtongilmore.com/media/posts/3/responsive/PXL_20261007_183538906-2-md.jpg 768w ,https://ashtongilmore.com/media/posts/3/responsive/PXL_20261007_183538906-2-lg.jpg 1024w\"></figure>",
+            "image": "https://ashtongilmore.com/media/posts/3/PXL_20261007_183538906.jpg",
+            "author": {
+                "name": "Ashton Gilmore"
+            },
+            "tags": [
+                   "CNC",
+                   "CAD"
+            ],
+            "date_published": "2026-11-29T17:38:47-07:00",
+            "date_modified": "2026-11-29T17:43:21-07:00"
+        },
+        {
+            "id": "https://ashtongilmore.com/custom-instruction-booklets-kit-cards/",
+            "url": "https://ashtongilmore.com/custom-instruction-booklets-kit-cards/",
+            "title": "Custom Instruction Booklets - Kit Cards",
+            "summary": "How can I make a complex kit easy to build? This was&hellip;",
+            "content_html": "<h2>How can I make a complex kit easy to build?</h2>\n<p>This was a custom job for Southern Utah University. <a href=\"https://www.linkedin.com/in/connor-cook-142063264/\" target=\"_blank\" rel=\"noopener noreferrer\">Connor Cook</a> designed the tower and its interlocking geometry in Fusion. I created instructions, packaging, and managed product photography.</p>\n<p>The tower assembles without glue or tools. The instructions needed to make that process understandable to someone seeing the parts for the first time. I turned engineering drawings into a numbered assembly guide with part callouts.</p>\n<h2>Packaging on a budget</h2>\n<p>Custom die-cut packaging was difficult to justify for the size of the run. We used floor protection board instead: it was inexpensive, available in rolls, and could be cut and scored with a large vinyl cutter.</p>\n<p>A pen plotter applied the artwork with a fine-line Sharpie. That gave us a way to produce the packaging in-house, with a finish that suited the kit.</p>\n<h2>The finished work</h2>\n<p>The deliverables included laser-cut kit cards, an illustrated instruction booklet, folded packaging, and product photography. This project brought together the practical work of manufacturing a product and explaining it to its eventual user.</p>\n<div class=\"gallery-wrapper gallery-wrapper--full\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"3\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://ashtongilmore.com/media/posts/2/gallery/miniBellTowerInstructions-page3.webp\" data-size=\"3300x2550\"><img loading=\"lazy\" src=\"https://ashtongilmore.com/media/posts/2/gallery/miniBellTowerInstructions-page3-thumbnail.webp\" alt=\"mini bell towers sample\" width=\"768\" height=\"593\"></a>\n<figcaption>page 3 of the mini instructions</figcaption>\n</figure>\n<figure class=\"gallery__item\"><a href=\"https://ashtongilmore.com/media/posts/2/gallery/BookLayout_BellTowerV2Instructions-spread-8.webp\" data-size=\"3300x2550\"><img loading=\"lazy\" src=\"https://ashtongilmore.com/media/posts/2/gallery/BookLayout_BellTowerV2Instructions-spread-8-thumbnail.webp\" alt=\"full size towers sample\" width=\"768\" height=\"593\"></a>\n<figcaption>spread including callout and sectional notes</figcaption>\n</figure>\n<figure class=\"gallery__item\"><a href=\"https://ashtongilmore.com/media/posts/2/gallery/bellTowerPackaging-outlines.webp\" data-size=\"1800x3750\"><img loading=\"lazy\" src=\"https://ashtongilmore.com/media/posts/2/gallery/bellTowerPackaging-outlines-thumbnail.webp\" alt=\"packaging front sample\" width=\"768\" height=\"1600\"></a>\n<figcaption>source file for pen plotting the front packaging cover</figcaption>\n</figure>\n</div></div>",
+            "image": "https://ashtongilmore.com/media/posts/2/bell-towers-lined-up.png",
+            "author": {
+                "name": "Ashton Gilmore"
+            },
+            "tags": [
+                   "Laser Cutting",
+                   "Graphic Design"
+            ],
+            "date_published": "2026-11-29T17:04:38-07:00",
+            "date_modified": "2026-11-29T17:19:38-07:00"
+        },
+        {
+            "id": "https://ashtongilmore.com/prehistoric-skull-scan/",
+            "url": "https://ashtongilmore.com/prehistoric-skull-scan/",
+            "title": "Prehistoric Skull Scan",
+            "summary": "<h1>The Project</h1>\n<p>This was a scan to print workflow completed for the Bryce Canvas Museum and outreach program. </p>\n<p>Completed for the Bryce Canyon Museum. We connected with BJ Cluff at Bryce Canyon National Park and we were able to quickly scan the skull and print it next day.<br>We chose to run high infill and print it from ASA as it would be handled by young children and may spend time in the sun and high heat areas. The ASA also provides a pleasant off-white color not unlike bone.</p>\n",
+            "content_html": "<h1>The Project</h1>\n<p>This was a scan to print workflow completed for the Bryce Canvas Museum and outreach program. </p>\n<p>Completed for the Bryce Canyon Museum. We connected with BJ Cluff at Bryce Canyon National Park and we were able to quickly scan the skull and print it next day.<br>We chose to run high infill and print it from ASA as it would be handled by young children and may spend time in the sun and high heat areas. The ASA also provides a pleasant off-white color not unlike bone.</p>\n\n<h6>Equipment:</h6>\n<p class=\"msg msg--highlight msg--info\">Artec Eva 3D Scanner<br>Bambulab H2S 3D Printer<br>~800g Polymaker ASA - White</p>\n<h2>Postprocessing</h2>\n<p>The skull may get airbrush painted by the park after handoff, but they aren't sure.</p>\n<p>Scanned on the school's Artec Eva Scanner, repaired and sliced for printing in Bambu studio. We printed it on a Bambulab H2S with a 0.4mm nozzle and .16mm layer height with variable layer height enabled for maximum smoothness while maintaining reasonable print times.</p>\n<p> </p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/1/dino-skull-bottom.jpg\" alt=\"\" width=\"3072\" height=\"4080\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/1/responsive/dino-skull-bottom-xs.jpg 300w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-bottom-sm.jpg 480w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-bottom-md.jpg 768w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-bottom-lg.jpg 1024w\"></figure>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://ashtongilmore.com/media/posts/1/dino-skull-top.jpg\" alt=\"\" width=\"3072\" height=\"4080\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://ashtongilmore.com/media/posts/1/responsive/dino-skull-top-xs.jpg 300w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-top-sm.jpg 480w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-top-md.jpg 768w ,https://ashtongilmore.com/media/posts/1/responsive/dino-skull-top-lg.jpg 1024w\"></figure>",
+            "author": {
+                "name": "Ashton Gilmore"
+            },
+            "tags": [
+                   "3D Scanning",
+                   "3D Printing"
+            ],
+            "date_published": "2026-11-29T16:18:55-07:00",
+            "date_modified": "2026-11-29T17:08:39-07:00"
+        }
+    ]
+}

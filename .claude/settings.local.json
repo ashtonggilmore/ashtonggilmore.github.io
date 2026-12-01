@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(xxd \"e:/PortfolioSite/ashtonggilmore.github.io/cipher.html\")",
-      "WebFetch(domain:api.anthropic.com)"
-    ]
-  }
-}
